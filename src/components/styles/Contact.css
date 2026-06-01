@@ -1,0 +1,122 @@
+.contact-section {
+  margin: auto;
+  padding-bottom: 100px;
+  margin-top: 100px;
+  position: relative;
+  z-index: 2;
+  background-color: var(--backgroundColor);
+}
+
+.contact-section h3 {
+  font-size: 60px;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0 0 56px;
+}
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 48px;
+  max-width: 760px;
+}
+
+.contact-content h2 {
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 44px;
+  margin: 0;
+  color: #d7d9e0;
+}
+
+.contact-content h2 > span {
+  color: var(--accentColor);
+}
+
+.contact-resume-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--backgroundColor);
+  background-color: var(--accentColor);
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+  box-shadow: 0 8px 30px rgba(20, 184, 166, 0.35);
+}
+
+.contact-resume-button svg {
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.contact-resume-button:hover {
+  background-color: #5eead4;
+  color: var(--backgroundColor);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px rgba(94, 234, 212, 0.55);
+}
+
+.contact-resume-button:hover svg {
+  transform: translateY(2px);
+}
+
+@media only screen and (max-width: 1600px) {
+  .contact-section h3 {
+    font-size: 50px;
+  }
+
+  .contact-content h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .contact-section h3 {
+    font-size: 40px;
+  }
+
+  .contact-content h2 {
+    font-size: 24px;
+    line-height: 34px;
+  }
+
+  .contact-resume-button {
+    font-size: 16px;
+    padding: 18px 32px;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .contact-section {
+    margin-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .contact-container {
+    width: calc(100% - 25px);
+  }
+
+  .contact-content {
+    gap: 32px;
+  }
+
+  .contact-content h2 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .contact-resume-button {
+    font-size: 14px;
+    padding: 16px 28px;
+    letter-spacing: 2px;
+  }
+}
